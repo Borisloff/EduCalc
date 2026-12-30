@@ -1,0 +1,249 @@
+<StaticMDCard>:
+    ripple_behavior: False
+    focus_behavior: False
+
+MDScreen:
+
+    name: 'home'
+    md_bg_color: app.theme_cls.backgroundColor
+
+    MDBoxLayout:
+
+        orientation: 'vertical'
+        padding: dp(10)
+        spacing: dp(10)
+
+        StaticMDCard:
+
+            radius: dp(40)
+            style: 'outlined'
+            size_hint: 1, None
+            height: dp(100)
+            padding: dp(10)
+            spacing: dp(10)
+
+            MDIconButton:
+
+                icon: 'theme-light-dark'
+                style: 'tonal'
+                pos_hint: {'center_y': 0.5}
+                on_release: app.theme_changer()
+
+            StaticMDCard:
+
+                style: 'filled'
+                radius: dp(40)
+
+                MDLabel:
+
+                    text: 'EduCalc'
+                    role: 'large'
+                    halign: 'center'
+                    font_style: 'Title'
+
+            MDIconButton:
+
+                icon: 'tune-variant'
+                style: 'tonal'
+                pos_hint: {'center_y': 0.5}
+                on_release: app.threshold_edit()
+
+        StaticMDCard:
+
+            radius: dp(40)
+            style: 'filled'
+            padding: dp(20)
+
+            MDLabel:
+
+                id: final_score
+                text: 'Итоговая оценка: '
+                role: 'large'
+                halign: 'center'
+                font_style: 'Title'
+
+        StaticMDCard:
+
+            radius: dp(40)
+            style: 'filled'
+            padding: dp(20)
+            orientation: 'vertical'
+
+            MDLabel:
+
+                id: average_score
+                text: 'Средняя оценка: '
+                role: 'large'
+                halign: 'center'
+                font_style: 'Title'
+
+            GradeScale:
+                id: grade_scale
+                size_hint_y: None
+                height: dp(22)
+                track_color: app.theme_cls.outlineVariantColor
+                accent_color: app.theme_cls.primaryColor
+                knob_color: app.theme_cls.onSurfaceColor
+
+        StaticMDCard:
+            radius: dp(40)
+            style: 'filled'
+            padding: dp(20)
+
+            MDScrollView:
+                id: scores_scroll
+                do_scroll_x: True
+                do_scroll_y: False
+                size_hint: 1, 1
+                bar_width: dp(4)
+                bar_margin: dp(4)
+                scroll_type: ['bars', 'content']
+                bar_color: app.theme_cls.primaryColor
+                bar_inactive_color: app.theme_cls.outlineVariantColor
+
+                MDBoxLayout:
+                    adaptive_width: True
+                    size_hint_y: 1
+
+                    Label:
+                        id: all_scores
+                        text: 'Все оценки: '
+                        font_name: 'GoogleSans'
+                        font_size: sp(22)
+                        color: app.theme_cls.onSurfaceColor
+                        size_hint_x: None
+                        width: max(scores_scroll.width, self.texture_size[0])
+                        halign: 'center'
+                        valign: 'middle'
+
+        StaticMDCard:
+
+            radius: dp(40)
+            style: 'outlined'
+            padding: dp(10)
+            spacing: dp(10)
+            size_hint: 1, None
+            height: dp(100)
+
+            MDButton:
+
+                style: 'tonal'
+                theme_width: 'Custom'
+                theme_height: 'Custom'
+                radius: dp(40)
+                size_hint: 1, 1
+                halign: 'center'
+                on_release: app.backspace()
+
+                MDButtonIcon:
+
+                    icon: 'keyboard-backspace'
+
+                MDButtonText:
+
+                    text: 'Стереть'
+                    theme_font_size: 'Custom'
+                    font_size: sp(22)
+
+
+            MDButton:
+
+                style: 'tonal'
+                theme_width: 'Custom'
+                theme_height: 'Custom'
+                radius: dp(40)
+                size_hint: 1, 1
+                halign: 'center'
+                on_release: app.clear_all()
+
+                MDButtonIcon:
+
+                    icon: 'close-circle-outline'
+
+                MDButtonText:
+
+                    text: 'Очистить'
+                    theme_font_size: 'Custom'
+                    font_size: sp(22)
+                    
+        StaticMDCard:
+
+            radius: dp(40)
+            style: 'outlined'
+            size_hint: 1, None
+            height: dp(200)
+
+            MDGridLayout:
+
+                cols: 2
+                padding: dp(10)
+                spacing: dp(10)
+
+
+                MDButton:
+
+                    style: 'tonal'
+                    theme_width: 'Custom'
+                    theme_height: 'Custom'
+                    radius: dp(40)
+                    size_hint: 1, 1
+                    halign: 'center'
+                    on_release: app.adding_score(score=2)
+
+                    MDButtonText:
+
+                        text: '2'
+                        pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+                        theme_font_size: 'Custom'
+                        font_size: sp(22)
+
+                MDButton:
+
+                    style: 'tonal'
+                    theme_width: 'Custom'
+                    theme_height: 'Custom'
+                    radius: dp(40)
+                    size_hint: 1, 1
+                    halign: 'center'
+                    on_release: app.adding_score(score=3)
+
+                    MDButtonText:
+
+                        text: '3'
+                        pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+                        theme_font_size: 'Custom'
+                        font_size: sp(22)
+
+                MDButton:
+
+                    style: 'tonal'
+                    theme_width: 'Custom'
+                    theme_height: 'Custom'
+                    radius: dp(40)
+                    size_hint: 1, 1
+                    halign: 'center'
+                    on_release: app.adding_score(score=4)
+
+                    MDButtonText:
+
+                        text: '4'
+                        pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+                        theme_font_size: 'Custom'
+                        font_size: sp(22)
+
+                MDButton:
+
+                    style: 'tonal'
+                    theme_width: 'Custom'
+                    theme_height: 'Custom'
+                    radius: dp(40)
+                    size_hint: 1, 1
+                    halign: 'center'
+                    on_release: app.adding_score(score=5)
+
+                    MDButtonText:
+
+                        text: '5'
+                        pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+                        theme_font_size: 'Custom'
+                        font_size: sp(22)

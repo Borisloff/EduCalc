@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Buildozer / Android packaging
+.buildozer/
+bin/
+*.apk
+*.aab
+
+# IDE / editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Logs & local configs
+*.log
+.env
+.env.*
+local_settings.py
