@@ -3,7 +3,7 @@
 
   <h1>EduCalc</h1>
   <p><strong>Итоговая оценка за секунду.</strong> Минималистичный калькулятор среднего балла в стиле Material You.</p>
-  <p><sub>ex. Лофф.Оценка, Эду.Калк</sub></p>
+  <p><sub>ex. Лофф.Оценка, Эду.Калк • Open Source</sub></p>
 
   <p>
     <a href="https://github.com/borisloff/EduCalc/releases/latest">
@@ -13,6 +13,7 @@
       <img src="https://img.shields.io/github/downloads/borisloff/EduCalc/total?style=for-the-badge&color=98B392&labelColor=1F241C&label=DOWNLOADS" alt="Downloads" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Android-98B392?style=for-the-badge&logo=android&logoColor=white&labelColor=1F241C" alt="Android" />
+    <img src="https://img.shields.io/badge/Open%20Source-GitHub-98B392?style=for-the-badge&logo=github&logoColor=white&labelColor=1F241C" alt="Open Source" />
     <a href="https://t.me/BorisloffDev">
       <img src="https://img.shields.io/badge/Telegram-@BorisloffDev-98B392?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1F241C" alt="Telegram" />
     </a>
@@ -27,6 +28,8 @@
   <p>
     <a href="https://github.com/borisloff/EduCalc/releases/latest"><strong>📥 Скачать APK (Releases)</strong></a>
     &nbsp;•&nbsp;
+    <a href="https://github.com/borisloff/EduCalc"><strong>💻 Исходный код</strong></a>
+    &nbsp;•&nbsp;
     <a href="https://github.com/borisloff/EduCalc/issues"><strong>🐞 Сообщить о баге</strong></a>
   </p>
 </div>
@@ -35,7 +38,7 @@
 
 ## О приложении
 
-**EduCalc** — удобное и простое приложение для быстрого расчёта средней и итоговой оценки. Создано для школьников, студентов, учителей и родителей — без лишних функций, перегруженных меню и траты ресурсов.
+**EduCalc** — удобное и простое приложение с открытым исходным кодом для быстрого расчёта средней и итоговой оценки. Создано для школьников, студентов, учителей и родителей — без лишних функций, перегруженных меню и траты ресурсов.
 
 ## ✨ Основные функции
 
@@ -60,6 +63,10 @@
 1. Перейдите в раздел **[Releases](https://github.com/borisloff/EduCalc/releases/latest)**.
 2. Скачайте последний `.apk`-файл.
 3. Установите приложение на устройство (при необходимости разрешите установку из неизвестных источников).
+
+## 🧩 Открытый исходный код
+
+Проект теперь полностью open source — исходники (`main.py`, `interface.kv`, `buildozer.spec` и ассеты) лежат прямо в [репозитории EduCalc](https://github.com/borisloff/EduCalc). Можно изучать код, собирать APK самостоятельно или присылать предложения и баг-репорты в [Issues](https://github.com/borisloff/EduCalc/issues).
 
 ## 📋 История версий
 
@@ -101,5 +108,5 @@
 ---
 
 <div align="center">
-  <sub>Разработано <strong><a href="https://t.me/BorisloffDev">BorisloffDev</a></strong> • Все права защищены</sub>
+  <sub>Разработано <strong><a href="https://t.me/BorisloffDev">BorisloffDev</a></strong> • <a href="https://github.com/borisloff/EduCalc">Open Source</a></sub>
 </div>
