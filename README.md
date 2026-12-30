@@ -3,7 +3,7 @@
 
   <h1>EduCalc</h1>
   <p><strong>Итоговая оценка за секунду.</strong> Минималистичный калькулятор среднего балла в стиле Material You.</p>
-  <p><sub>ex. Лофф.Оценка, Эду.Калк • Open Source</sub></p>
+  <p><sub>ex. Лофф.Оценка, Эду.Калк • Open Source (GPL-3.0)</sub></p>
 
   <p>
     <a href="https://github.com/borisloff/EduCalc/releases/latest">
@@ -13,7 +13,9 @@
       <img src="https://img.shields.io/github/downloads/borisloff/EduCalc/total?style=for-the-badge&color=98B392&labelColor=1F241C&label=DOWNLOADS" alt="Downloads" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Android-98B392?style=for-the-badge&logo=android&logoColor=white&labelColor=1F241C" alt="Android" />
-    <img src="https://img.shields.io/badge/Open%20Source-GitHub-98B392?style=for-the-badge&logo=github&logoColor=white&labelColor=1F241C" alt="Open Source" />
+    <a href="LICENSE">
+      <img src="https://img.shields.io/badge/License-GPL--3.0-98B392?style=for-the-badge&labelColor=1F241C" alt="License GPL-3.0" />
+    </a>
     <a href="https://t.me/BorisloffDev">
       <img src="https://img.shields.io/badge/Telegram-@BorisloffDev-98B392?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1F241C" alt="Telegram" />
     </a>
@@ -64,9 +66,9 @@
 2. Скачайте последний `.apk`-файл.
 3. Установите приложение на устройство (при необходимости разрешите установку из неизвестных источников).
 
-## 🧩 Открытый исходный код
+## 🧩 Открытый исходный код и лицензия
 
-Проект теперь полностью open source — исходники (`main.py`, `interface.kv`, `buildozer.spec` и ассеты) лежат прямо в [репозитории EduCalc](https://github.com/borisloff/EduCalc). Можно изучать код, собирать APK самостоятельно или присылать предложения и баг-репорты в [Issues](https://github.com/borisloff/EduCalc/issues).
+Проект распространяется под лицензией **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)**. Исходники (`main.py`, `interface.kv`, `buildozer.spec` и ассеты) лежат прямо в [репозитории EduCalc](https://github.com/borisloff/EduCalc) — можно изучать код, собирать APK самостоятельно или присылать предложения и баг-репорты в [Issues](https://github.com/borisloff/EduCalc/issues).
 
 ## 📋 История версий
 
@@ -108,5 +110,5 @@
 ---
 
 <div align="center">
-  <sub>Разработано <strong><a href="https://t.me/BorisloffDev">BorisloffDev</a></strong> • <a href="https://github.com/borisloff/EduCalc">Open Source</a></sub>
+  <sub>Разработано <strong><a href="https://t.me/BorisloffDev">BorisloffDev</a></strong> • <a href="LICENSE">GPL-3.0</a></sub>
 </div>
